@@ -24,6 +24,14 @@ A signal shop's intake queue mixes repeat calls, hazards and routine work. On on
 
 Closure time is when the 311 record was closed. It is not a verified field repair, and no contractual SLA target is published in the data, so this project reports durations and **does not claim SLA compliance**. Means and medians cover closed records only (165 P1, 87 P2 and 1,511 P3 tickets were still open at download), so the P3 figures in particular are understated.
 
+### Closure curves
+
+![Share of tickets closed by age](assets/fig2_closure_curves.png)
+
+P3 closures jump sharply near 240 hours (10 days), which is also where the P3 median sits. This looks like a scheduled or batch closure step, though the public data does not say. Read P3 durations as record-closing behaviour more than repair speed.
+
+Exportable tables (CSV and LaTeX) are in [`results/tables/`](results/tables/).
+
 ## 2. Public data provenance and SHA-256 audit
 
 | Snapshot | Source | Rows | Use |
@@ -43,6 +51,8 @@ The committed CSVs are the frozen snapshot. The portals revise records, so `--fo
 
 **Check against real labels.** Chicago publishes its own `duplicate` flag. On September 2026 reports the same algorithm reaches precision 0.72, recall 0.73 and F1 0.73, and 87% of correct hits name the same parent. So about one merge in four is not a duplicate by Chicago's definition: review merged tickets before cancelling a dispatch. The 30 m / 72 h default was set in advance. A 336 h window scores higher on July–August (F1 0.71 against 0.65) but not on September (0.72 against 0.73). The full sweep is in [`results/dedup_validation.json`](results/dedup_validation.json). NYC has no such flag, so accuracy on NYC is **not measured**.
 
+![Precision and recall across deduplication settings](assets/fig3_dedup_sweep.png)
+
 **P1 overrides** ([`src/rules.py`](src/rules.py)), applied before and independently of any model:
 
 | Rule | Triggers on | NYC reports |
@@ -54,6 +64,8 @@ The committed CSVs are the frozen snapshot. The portals revise records, so `--fo
 | `RIGHT_OF_WAY_INDICATION` | Vehicle signal head turned or missing | 261 |
 | `POSSIBLE_SIGNAL_INDICATION` | "Traffic Signal Light" filed under street lights | 183 |
 | `FLASHING`, `TEXT_*` | Flashing hazard descriptor; hazard words in an API `description` | 0 in this snapshot |
+
+![Reports by triage rule](assets/fig4_rule_counts.png)
 
 The first rule is the large one. The public fields do not say whether a controller fault is flash, stuck recall or a minor timing complaint, so all are P1. This inflates the P1 queue on purpose. An agency with richer intake codes should narrow it.
 
@@ -83,6 +95,7 @@ pytest -q
 python scripts/validate_dedup.py       # Chicago duplicate-flag check
 python scripts/evaluate.py             # metrics, audit log, 5-day export
 python scripts/generate_hero_figure.py
+python scripts/generate_figures_tables.py   # figures 2-4 and tables
 uvicorn src.api:app                    # docs at http://127.0.0.1:8000/docs
 ```
 

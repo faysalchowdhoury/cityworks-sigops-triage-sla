@@ -1,0 +1,4 @@
+Priority,Tickets,Open,Median h,Mean h,P90 h,Closed in 24 h %,Closed in 7 d %
+P1 Immediate,"7,970",165,2.3,68.1,131.4,79.3,89.5
+P2 Urgent,"3,906",87,16.8,126.8,239.6,58.5,84.8
+P3 Routine,"9,389","1,511",239.4,488.4,"1,428.7",1.5,13.0

@@ -13,3 +13,4 @@ jobs:
       - run: pytest -q
       - run: python scripts/validate_dedup.py
       - run: python scripts/evaluate.py
+      - run: python scripts/generate_figures_tables.py
