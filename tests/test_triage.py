@@ -25,6 +25,7 @@ def report(key, hours=0, kind=LIGHT, d1="Street Light Out", d2="", lat=40.7, lon
     (SIGNAL, "Veh Signal Lamp", "Allout", ""),
     (SIGNAL, "Flashing Hazard", "", ""),
     (SIGNAL, "Post", "Down", ""),
+    (SIGNAL, "Post", "Leaning", ""),
     (LIGHT, "Lamppost Knocked Down", "", ""),
     (LIGHT, "Lamppost Wire Exposed", "", ""),
     (LIGHT, "Street Light Out", "", "signal is flashing all red"),

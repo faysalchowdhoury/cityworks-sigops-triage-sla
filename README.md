@@ -17,10 +17,10 @@ A signal shop's intake queue mixes repeat calls, hazards and routine work. On on
 | Public reports | 25,238 |
 | Tickets after deduplication | 21,265 (3,973 reports merged, 15.7%) |
 | Tickets raised in priority by a later report | 216 |
-| P1 Immediate / P2 Urgent / P3 Routine tickets | 7,970 / 3,906 / 9,389 |
+| P1 Immediate / P2 Urgent / P3 Routine tickets | 7,989 / 3,887 / 9,389 |
 | Median 311 closure time, P1 / P2 / P3 | 2.3 h / 16.8 h / 239.4 h |
-| Mean 311 closure time, P1 / P2 / P3 | 68.1 h / 126.8 h / 488.4 h |
-| Signal tickets in the 14–18 Sep log | 561 (282 are P1) |
+| Mean 311 closure time, P1 / P2 / P3 | 68.7 h / 125.8 h / 488.4 h |
+| Signal tickets in the 14–18 Sep log | 561 (283 are P1) |
 
 Closure time is when the 311 record was closed. It is not a verified field repair, and no contractual SLA target is published in the data, so this project reports durations and **does not claim SLA compliance**. Means and medians cover closed records only (165 P1, 87 P2 and 1,511 P3 tickets were still open at download), so the P3 figures in particular are understated.
 
@@ -59,7 +59,7 @@ The committed CSVs are the frozen snapshot. The portals revise records, so `--fo
 |---|---|---|
 | `CONTROLLER_FLASH_STUCK_POSSIBLE` | Controller or conflict monitor, sequence fault, vehicle signal operating improperly | 6,777 |
 | `DARK_SIGNAL` | All out | 1,809 |
-| `STRUCTURE_DOWN_OR_HANGING` | Down, hanging, leaning, knocked down, lamppost missing | 1,168 |
+| `STRUCTURE_DOWN_OR_HANGING` | Down, hanging, leaning, knocked down, lamppost missing | 1,187 |
 | `ELECTRICAL_EXPOSURE` | Exposed wire, base door or cover | 382 |
 | `RIGHT_OF_WAY_INDICATION` | Vehicle signal head turned or missing | 261 |
 | `POSSIBLE_SIGNAL_INDICATION` | "Traffic Signal Light" filed under street lights | 183 |
@@ -69,15 +69,15 @@ The committed CSVs are the frozen snapshot. The portals revise records, so `--fo
 
 The first rule is the large one. The public fields do not say whether a controller fault is flash, stuck recall or a minor timing complaint, so all are P1. This inflates the P1 queue on purpose. An agency with richer intake codes should narrow it.
 
-**What "zero missed P1" means.** All 10,580 rule-matched reports sit in P1 tickets. That is a software invariant, tested in CI. It is **not** a measured field false-negative rate, because no public ground truth for hazard severity exists.
+**What "zero missed P1" means.** All 10,599 rule-matched reports sit in P1 tickets. That is a software invariant, tested in CI. It is **not** a measured field false-negative rate, because no public ground truth for hazard severity exists.
 
 **Optional ML baselines** ([`src/ml_baseline.py`](src/ml_baseline.py), trained July–August, scored September):
 
 | Question | Result |
 |---|---|
 | Order P2/P3 by risk of slower-than-median closure | ROC AUC 0.92, against 0.87 for "P2 before P3" alone |
-| Same, inside P3 only | ROC AUC 0.65 |
-| Let a model without descriptor fields decide P1 | Misses 355 of 2,799 rule-P1 reports (recall 0.87) |
+| Same, inside P3 only | ROC AUC 0.64 |
+| Let a model without descriptor fields decide P1 | Misses 355 of 2,802 rule-P1 reports (recall 0.87) |
 
 The model adds little inside the routine class and must never own the P1 decision. It predicts closure speed, which reflects agency practice, not how urgent a defect is.
 

@@ -6,37 +6,37 @@
   "duplicate_reduction_pct": 15.7,
   "tickets_escalated_by_later_report": 216,
   "tickets_by_priority": {
-    "P1": 7970,
-    "P2": 3906,
+    "P1": 7989,
+    "P2": 3887,
     "P3": 9389
   },
   "reports_by_rule": {
     "ROUTINE_MAINTENANCE": 10087,
     "CONTROLLER_FLASH_STUCK_POSSIBLE": 6777,
-    "SIGNAL_COMPONENT": 4169,
+    "SIGNAL_COMPONENT": 4150,
     "DARK_SIGNAL": 1809,
-    "STRUCTURE_DOWN_OR_HANGING": 1168,
+    "STRUCTURE_DOWN_OR_HANGING": 1187,
     "MULTIPLE_LIGHTS_OUT": 402,
     "ELECTRICAL_EXPOSURE": 382,
     "RIGHT_OF_WAY_INDICATION": 261,
     "POSSIBLE_SIGNAL_INDICATION": 183
   },
-  "p1_reports": 10580,
+  "p1_reports": 10599,
   "p1_reports_in_non_p1_ticket": 0,
   "closure_by_priority": {
     "P1": {
-      "tickets": 7970,
-      "with_closure_time": 7799,
+      "tickets": 7989,
+      "with_closure_time": 7818,
       "open": 165,
-      "mean_h": 68.1,
+      "mean_h": 68.7,
       "median_h": 2.3,
-      "p90_h": 131.4
+      "p90_h": 131.7
     },
     "P2": {
-      "tickets": 3906,
-      "with_closure_time": 3817,
+      "tickets": 3887,
+      "with_closure_time": 3798,
       "open": 87,
-      "mean_h": 126.8,
+      "mean_h": 125.8,
       "median_h": 16.8,
       "p90_h": 239.6
     },
@@ -51,23 +51,23 @@
   },
   "export_start": "2026-09-14",
   "export_signal_tickets": 561,
-  "export_signal_p1": 282,
-  "audit_head": "61276c462c0a41762e676e388900f2e269d09b8b5f029059bf9d4e076cf23956",
+  "export_signal_p1": 283,
+  "audit_head": "d0a0e220a67977f0688ec72fa3db119c701e82ecde8e0785dcabd8215465900c",
   "ml_routine_score": {
-    "train_tickets": 5521,
-    "test_tickets": 5033,
-    "train_median_closure_hours": 154.7,
+    "train_tickets": 5508,
+    "test_tickets": 5030,
+    "train_median_closure_hours": 155.0,
     "test_slow_share": 0.729,
-    "roc_auc": 0.922,
-    "rule_only_roc_auc": 0.874,
+    "roc_auc": 0.92,
+    "rule_only_roc_auc": 0.873,
     "roc_auc_within_class": {
-      "P2": 0.879,
-      "P3": 0.645
+      "P2": 0.88,
+      "P3": 0.641
     }
   },
   "ml_model_only_p1": {
     "test_reports": 8333,
-    "test_rule_p1": 2799,
+    "test_rule_p1": 2802,
     "model_only_missed_p1": 355,
     "model_only_recall": 0.873,
     "rules_missed_p1": 0

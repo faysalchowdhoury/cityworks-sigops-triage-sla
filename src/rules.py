@@ -38,7 +38,7 @@ def safety_rule(complaint_type: str, descriptor: str = "", descriptor_2: str = "
     if signal and (d1 in CONTROLLER or d2 == "out of sequence"
                    or (d1 == "vehicle signal" and d2 == "operating improperly")):
         return "CONTROLLER_FLASH_STUCK_POSSIBLE"
-    if d2 in {"down", "hanging"} or any(t in d1 for t in ("knocked down", "hanging", "leaning")) \
+    if d2 in {"down", "hanging", "leaning"} or any(t in d1 for t in ("knocked down", "hanging", "leaning")) \
             or d1 == "lamppost missing":
         return "STRUCTURE_DOWN_OR_HANGING"
     if d2 == "exposed" or "wire exposed" in d1 or "wires exposed" in d1 or "base door" in d1:
