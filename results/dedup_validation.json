@@ -1,0 +1,400 @@
+{
+  "default": {
+    "radius_m": 30,
+    "window_h": 72,
+    "tune": {
+      "reports": 13490,
+      "city_flagged_duplicates": 2148,
+      "predicted_duplicates": 1795,
+      "precision": 0.719,
+      "recall": 0.601,
+      "f1": 0.654,
+      "same_parent_share_of_hits": 0.826
+    },
+    "holdout": {
+      "reports": 5991,
+      "city_flagged_duplicates": 796,
+      "predicted_duplicates": 805,
+      "precision": 0.723,
+      "recall": 0.731,
+      "f1": 0.727,
+      "same_parent_share_of_hits": 0.866
+    }
+  },
+  "best_on_tune": {
+    "radius_m": 30,
+    "window_h": 336,
+    "tune": {
+      "reports": 13490,
+      "city_flagged_duplicates": 2148,
+      "predicted_duplicates": 2365,
+      "precision": 0.679,
+      "recall": 0.747,
+      "f1": 0.711,
+      "same_parent_share_of_hits": 0.808
+    },
+    "holdout": {
+      "reports": 5991,
+      "city_flagged_duplicates": 796,
+      "predicted_duplicates": 1018,
+      "precision": 0.642,
+      "recall": 0.822,
+      "f1": 0.721,
+      "same_parent_share_of_hits": 0.839
+    }
+  },
+  "sweep": [
+    {
+      "radius_m": 10,
+      "window_h": 24,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 1037,
+        "precision": 0.823,
+        "recall": 0.397,
+        "f1": 0.536,
+        "same_parent_share_of_hits": 0.834
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 519,
+        "precision": 0.834,
+        "recall": 0.544,
+        "f1": 0.659,
+        "same_parent_share_of_hits": 0.845
+      }
+    },
+    {
+      "radius_m": 10,
+      "window_h": 72,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 1371,
+        "precision": 0.8,
+        "recall": 0.511,
+        "f1": 0.623,
+        "same_parent_share_of_hits": 0.82
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 643,
+        "precision": 0.784,
+        "recall": 0.633,
+        "f1": 0.7,
+        "same_parent_share_of_hits": 0.843
+      }
+    },
+    {
+      "radius_m": 10,
+      "window_h": 168,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 1624,
+        "precision": 0.78,
+        "recall": 0.589,
+        "f1": 0.671,
+        "same_parent_share_of_hits": 0.798
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 747,
+        "precision": 0.731,
+        "recall": 0.686,
+        "f1": 0.708,
+        "same_parent_share_of_hits": 0.83
+      }
+    },
+    {
+      "radius_m": 10,
+      "window_h": 336,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 1802,
+        "precision": 0.757,
+        "recall": 0.635,
+        "f1": 0.691,
+        "same_parent_share_of_hits": 0.798
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 816,
+        "precision": 0.695,
+        "recall": 0.712,
+        "f1": 0.703,
+        "same_parent_share_of_hits": 0.824
+      }
+    },
+    {
+      "radius_m": 30,
+      "window_h": 24,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 1357,
+        "precision": 0.74,
+        "recall": 0.467,
+        "f1": 0.573,
+        "same_parent_share_of_hits": 0.855
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 642,
+        "precision": 0.771,
+        "recall": 0.622,
+        "f1": 0.688,
+        "same_parent_share_of_hits": 0.855
+      }
+    },
+    {
+      "radius_m": 30,
+      "window_h": 72,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 1795,
+        "precision": 0.719,
+        "recall": 0.601,
+        "f1": 0.654,
+        "same_parent_share_of_hits": 0.826
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 805,
+        "precision": 0.723,
+        "recall": 0.731,
+        "f1": 0.727,
+        "same_parent_share_of_hits": 0.866
+      }
+    },
+    {
+      "radius_m": 30,
+      "window_h": 168,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 2119,
+        "precision": 0.702,
+        "recall": 0.692,
+        "f1": 0.697,
+        "same_parent_share_of_hits": 0.81
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 940,
+        "precision": 0.673,
+        "recall": 0.795,
+        "f1": 0.729,
+        "same_parent_share_of_hits": 0.852
+      }
+    },
+    {
+      "radius_m": 30,
+      "window_h": 336,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 2365,
+        "precision": 0.679,
+        "recall": 0.747,
+        "f1": 0.711,
+        "same_parent_share_of_hits": 0.808
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 1018,
+        "precision": 0.642,
+        "recall": 0.822,
+        "f1": 0.721,
+        "same_parent_share_of_hits": 0.839
+      }
+    },
+    {
+      "radius_m": 50,
+      "window_h": 24,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 1860,
+        "precision": 0.59,
+        "recall": 0.511,
+        "f1": 0.547,
+        "same_parent_share_of_hits": 0.821
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 850,
+        "precision": 0.625,
+        "recall": 0.667,
+        "f1": 0.645,
+        "same_parent_share_of_hits": 0.815
+      }
+    },
+    {
+      "radius_m": 50,
+      "window_h": 72,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 2417,
+        "precision": 0.583,
+        "recall": 0.656,
+        "f1": 0.617,
+        "same_parent_share_of_hits": 0.793
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 1048,
+        "precision": 0.598,
+        "recall": 0.788,
+        "f1": 0.68,
+        "same_parent_share_of_hits": 0.828
+      }
+    },
+    {
+      "radius_m": 50,
+      "window_h": 168,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 2847,
+        "precision": 0.575,
+        "recall": 0.763,
+        "f1": 0.656,
+        "same_parent_share_of_hits": 0.791
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 1212,
+        "precision": 0.563,
+        "recall": 0.857,
+        "f1": 0.679,
+        "same_parent_share_of_hits": 0.823
+      }
+    },
+    {
+      "radius_m": 50,
+      "window_h": 336,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 3133,
+        "precision": 0.561,
+        "recall": 0.818,
+        "f1": 0.666,
+        "same_parent_share_of_hits": 0.788
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 1315,
+        "precision": 0.536,
+        "recall": 0.886,
+        "f1": 0.668,
+        "same_parent_share_of_hits": 0.82
+      }
+    },
+    {
+      "radius_m": 100,
+      "window_h": 24,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 2457,
+        "precision": 0.468,
+        "recall": 0.535,
+        "f1": 0.499,
+        "same_parent_share_of_hits": 0.768
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 1104,
+        "precision": 0.505,
+        "recall": 0.701,
+        "f1": 0.587,
+        "same_parent_share_of_hits": 0.778
+      }
+    },
+    {
+      "radius_m": 100,
+      "window_h": 72,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 3196,
+        "precision": 0.457,
+        "recall": 0.68,
+        "f1": 0.546,
+        "same_parent_share_of_hits": 0.732
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 1379,
+        "precision": 0.479,
+        "recall": 0.829,
+        "f1": 0.607,
+        "same_parent_share_of_hits": 0.786
+      }
+    },
+    {
+      "radius_m": 100,
+      "window_h": 168,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 3752,
+        "precision": 0.451,
+        "recall": 0.788,
+        "f1": 0.574,
+        "same_parent_share_of_hits": 0.711
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 1578,
+        "precision": 0.449,
+        "recall": 0.891,
+        "f1": 0.597,
+        "same_parent_share_of_hits": 0.787
+      }
+    },
+    {
+      "radius_m": 100,
+      "window_h": 336,
+      "tune": {
+        "reports": 13490,
+        "city_flagged_duplicates": 2148,
+        "predicted_duplicates": 4127,
+        "precision": 0.442,
+        "recall": 0.85,
+        "f1": 0.582,
+        "same_parent_share_of_hits": 0.715
+      },
+      "holdout": {
+        "reports": 5991,
+        "city_flagged_duplicates": 796,
+        "predicted_duplicates": 1716,
+        "precision": 0.43,
+        "recall": 0.927,
+        "f1": 0.588,
+        "same_parent_share_of_hits": 0.778
+      }
+    }
+  ]
+}

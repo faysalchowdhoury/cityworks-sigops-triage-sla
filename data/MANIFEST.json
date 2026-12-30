@@ -1,0 +1,50 @@
+{
+  "created_window": [
+    "2026-07-01T00:00:00",
+    "2026-09-30T23:59:59"
+  ],
+  "datasets": {
+    "nyc": {
+      "name": "NYC 311 Service Requests (erm2-nwe9)",
+      "source_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.csv?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cstatus%2Ccomplaint_type%2Cdescriptor%2Cdescriptor_2%2Cborough%2Cintersection_street_1%2Cintersection_street_2%2Clatitude%2Clongitude%2Copen_data_channel_type&%24where=complaint_type+in%28%27Traffic+Signal+Condition%27%2C%27Street+Light+Condition%27%29+AND+created_date+between+%272026-07-01T00%3A00%3A00%27+and+%272026-09-30T23%3A59%3A59%27&%24order=unique_key&%24limit=50000&%24offset=0",
+      "downloaded_utc": "2026-12-30T23:09:25+00:00",
+      "file": "data/raw/nyc_311_signal_streetlight.csv",
+      "row_count": 25238,
+      "columns": [
+        "unique_key",
+        "created_date",
+        "closed_date",
+        "status",
+        "complaint_type",
+        "descriptor",
+        "descriptor_2",
+        "borough",
+        "intersection_street_1",
+        "intersection_street_2",
+        "latitude",
+        "longitude",
+        "open_data_channel_type"
+      ],
+      "sha256": "e8793e871d2ba61cd54a807a068692812f77c97643cbf2170a85c979d5afa948"
+    },
+    "chicago": {
+      "name": "Chicago 311 Service Requests (v6vf-nfxy)",
+      "source_url": "https://data.cityofchicago.org/resource/v6vf-nfxy.csv?%24select=sr_number%2Ccreated_date%2Cclosed_date%2Cstatus%2Csr_type%2Cduplicate%2Cparent_sr_number%2Clatitude%2Clongitude&%24where=sr_type+in%28%27Traffic+Signal+Out+Complaint%27%2C%27Street+Light+Out+Complaint%27%2C%27Alley+Light+Out+Complaint%27%2C%27Viaduct+Light+Out+Complaint%27%2C%27Street+Light+Pole+Damage+Complaint%27%2C%27Street+Light+Pole+Door+Missing+Complaint%27%29+AND+created_date+between+%272026-07-01T00%3A00%3A00%27+and+%272026-09-30T23%3A59%3A59%27&%24order=sr_number&%24limit=50000&%24offset=0",
+      "downloaded_utc": "2026-12-30T23:09:30+00:00",
+      "file": "data/raw/chicago_311_signal_streetlight.csv",
+      "row_count": 19481,
+      "columns": [
+        "sr_number",
+        "created_date",
+        "closed_date",
+        "status",
+        "sr_type",
+        "duplicate",
+        "parent_sr_number",
+        "latitude",
+        "longitude"
+      ],
+      "sha256": "7f85f8f57d03faaf9aefb2109420caf25e6dd7519e41efb0a759c3a4d9254041"
+    }
+  }
+}

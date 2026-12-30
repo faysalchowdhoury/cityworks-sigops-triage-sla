@@ -1,0 +1,75 @@
+{
+  "source_sha256": "e8793e871d2ba61cd54a807a068692812f77c97643cbf2170a85c979d5afa948",
+  "raw_reports": 25238,
+  "tickets_after_dedup": 21265,
+  "duplicates_merged": 3973,
+  "duplicate_reduction_pct": 15.7,
+  "tickets_escalated_by_later_report": 216,
+  "tickets_by_priority": {
+    "P1": 7970,
+    "P2": 3906,
+    "P3": 9389
+  },
+  "reports_by_rule": {
+    "ROUTINE_MAINTENANCE": 10087,
+    "CONTROLLER_FLASH_STUCK_POSSIBLE": 6777,
+    "SIGNAL_COMPONENT": 4169,
+    "DARK_SIGNAL": 1809,
+    "STRUCTURE_DOWN_OR_HANGING": 1168,
+    "MULTIPLE_LIGHTS_OUT": 402,
+    "ELECTRICAL_EXPOSURE": 382,
+    "RIGHT_OF_WAY_INDICATION": 261,
+    "POSSIBLE_SIGNAL_INDICATION": 183
+  },
+  "p1_reports": 10580,
+  "p1_reports_in_non_p1_ticket": 0,
+  "closure_by_priority": {
+    "P1": {
+      "tickets": 7970,
+      "with_closure_time": 7799,
+      "open": 165,
+      "mean_h": 68.1,
+      "median_h": 2.3,
+      "p90_h": 131.4
+    },
+    "P2": {
+      "tickets": 3906,
+      "with_closure_time": 3817,
+      "open": 87,
+      "mean_h": 126.8,
+      "median_h": 16.8,
+      "p90_h": 239.6
+    },
+    "P3": {
+      "tickets": 9389,
+      "with_closure_time": 7863,
+      "open": 1511,
+      "mean_h": 488.4,
+      "median_h": 239.4,
+      "p90_h": 1428.7
+    }
+  },
+  "export_start": "2026-09-14",
+  "export_signal_tickets": 561,
+  "export_signal_p1": 282,
+  "audit_head": "61276c462c0a41762e676e388900f2e269d09b8b5f029059bf9d4e076cf23956",
+  "ml_routine_score": {
+    "train_tickets": 5521,
+    "test_tickets": 5033,
+    "train_median_closure_hours": 154.7,
+    "test_slow_share": 0.729,
+    "roc_auc": 0.922,
+    "rule_only_roc_auc": 0.874,
+    "roc_auc_within_class": {
+      "P2": 0.879,
+      "P3": 0.645
+    }
+  },
+  "ml_model_only_p1": {
+    "test_reports": 8333,
+    "test_rule_p1": 2799,
+    "model_only_missed_p1": 355,
+    "model_only_recall": 0.873,
+    "rules_missed_p1": 0
+  }
+}
